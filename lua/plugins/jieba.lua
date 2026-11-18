@@ -1,8 +1,8 @@
 return {
   "kkew3/jieba.vim",
   vscode = true,
-  branch = "release",
-  build = ":call jieba_vim#install()",
+  -- 本地构建：main + 寄存器 "0 修复（未发上游前走本地目录，不再运行时打补丁）
+  dir = vim.fn.expand("~/.local/src/jieba.vim"),
   dependencies = "tpope/vim-repeat",
   init = function()
     vim.g.jieba_vim_lazy = 1
