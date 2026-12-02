@@ -1,6 +1,6 @@
 return {
   {
-    "tokyonight.nvim",
+    "folke/tokyonight.nvim",
     opts = {
       transparent = true,
       style = "day",
